@@ -1,0 +1,7 @@
+/.github
+/PROMPTS.md
+/SPEC.md
+node_modules/
+android/
+jdk/
+dist/
